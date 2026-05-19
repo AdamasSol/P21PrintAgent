@@ -1,0 +1,21 @@
+When to submit a request in EpicWeb
+There are Certain Instances Where Epicor Technical Consulting May Need to be Involved.
+• DNS configuration.
+• SSL certificate acquisition and installation.
+• Site to site VPN connections.
+• Public/Internet firewall configuration changes.
+
+Require
+1 machine for each location static IP
+Will Be for PrintSrv and CCard Services
+OB-PRSRV
+TO-PRSRV
+BA-PRSRV
+KI-PRSRV
+DC-PRSRV
+
+all printers installed with Descriptive names
+
+Will Need to schedule call with Support for Config and SSL setups
+
+
